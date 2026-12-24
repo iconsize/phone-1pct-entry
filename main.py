@@ -21,4 +21,5 @@ def deliver() -> Path:
 
 
 if __name__ == "__main__":
+    # Deliver the last words and say where they landed.
     print(deliver())
